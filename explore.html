@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Whangārei & Northland | Wolfe Street</title>
+    <meta name="description" content="Your gateway to the Winterless North. Discover the best of Northland's culture, adventure, and local cuisine from your base at Wolfe Street in Whangārei.">
+    <meta property="og:image" content="https://wolfecollection.b-cdn.net/Discover/Adventure/MT-MANAIA-1300x861.jpg">
+    <link rel="icon" type="image/png" href="https://wolfecollection.b-cdn.net/Screenshot%202025-08-24%208.13.16%20PM.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-primary': '#0D505E',
+                        'brand-secondary': '#E4B363',
+                        'brand-light': '#F3F4F6',
+                        'brand-dark': '#111827',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="antialiased">
+    <header class="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md z-50 shadow-sm">
+        <nav class="container mx-auto px-6 py-2 flex justify-between items-center">
+            <a href="/" class="-ml-2"><img src="https://wolfecollection.b-cdn.net/WOLFESTREETLOGO%20(1).png" alt="Wolfe Street - Home" class="h-14"></a>
+            <div id="desktop-nav" class="hidden lg:flex items-center space-x-8">
+                <a href="/book-a-room" class="text-[#111828] hover:text-[#0d515e] transition duration-300">Book a Room</a>
+                <a href="/groups" class="text-[#111828] hover:text-[#0d515e] transition duration-300">Group Bookings</a>
+                <a href="/space-and-experience" class="text-[#111828] hover:text-[#0d515e] transition duration-300">The Space & Experience</a>
+                <a href="/explore" class="text-[#111828] hover:text-[#0d515e] transition duration-300">Explore Whangārei</a>
+                <a href="/contact" class="text-[#111828] hover:text-[#0d515e] transition duration-300">Contact</a>
+                <a href="https://wolfestreet.guestybookings.com/en/properties?minOccupancy=1" target="_blank" rel="noopener noreferrer" class="bg-brand-secondary text-white font-semibold px-5 py-2 rounded-lg hover:opacity-90 transition duration-300 shadow cta-button">Book Now</a>
+            </div>
+            <div class="lg:hidden"><button id="mobile-menu-button" class="text-gray-700 focus:outline-none" aria-label="Open navigation menu"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg></button></div>
+        </nav>
+        <div id="mobile-menu" class="hidden lg:hidden px-6 pb-4 bg-white">
+            <a href="/book-a-room" class="block py-2 text-[#111828] hover:text-[#0d515e]">Book a Room</a>
+            <a href="/groups" class="block py-2 text-[#111828] hover:text-[#0d515e]">Group Bookings</a>
+            <a href="/space-and-experience" class="block py-2 text-[#111828] hover:text-[#0d515e]">The Space & Experience</a>
+            <a href="/explore" class="block py-2 text-[#111828] hover:text-[#0d515e]">Explore Whangārei</a>
+            <a href="/contact" class="block py-2 text-[#111828] hover:text-[#0d515e]">Contact</a>
+            <a href="https://wolfestreet.guestybookings.com/en/properties?minOccupancy=1" target="_blank" rel="noopener noreferrer" class="block mt-4 bg-brand-secondary text-white font-semibold text-center px-5 py-2 rounded-lg hover:opacity-90 shadow cta-button">Book Now</a>
+        </div>
+    </header>
+    <main class="bg-white">
+        <div class="pt-24 lg:pt-32 pb-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-3xl mx-auto">
+                    <h1 class="text-4xl md:text-5xl font-bold text-brand-dark">Your Gateway to the Winterless North</h1>
+                    <p class="mt-4 text-lg text-muted">Wolfe Street is the perfect base for your Northland adventure. From our doorstep, discover a region rich in culture, natural beauty, and thrilling activities.</p>
+                </div>
+                <div class="mt-16 border-b border-gray-200">
+                    <nav class="-mb-px flex justify-center space-x-4 sm:space-x-8" aria-label="Tabs">
+                        <a href="#" data-tab="adventure" class="tab-link active whitespace-nowrap py-4 px-1 border-b-2 font-medium text-base sm:text-lg text-gray-500 hover:text-brand-primary hover:border-brand-primary">Adventure</a>
+                        <a href="#" data-tab="culture" class="tab-link whitespace-nowrap py-4 px-1 border-b-2 font-medium text-base sm:text-lg text-gray-500 hover:text-brand-primary hover:border-brand-primary">Culture</a>
+                        <a href="#" data-tab="eat-drink" class="tab-link whitespace-nowrap py-4 px-1 border-b-2 font-medium text-base sm:text-lg text-gray-500 hover:text-brand-primary hover:border-brand-primary">Eat & Drink</a>
+                    </nav>
+                </div>
+                <div class="mt-8">
+                    <div id="tab-adventure" class="tab-content active">
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/Discover/Adventure/MT-MANAIA-1300x861.jpg" alt="Hikers on the Mount Manaia Track overlooking the Whangarei Harbour." class="w-full h-56 object-cover"><div class="p-6"><h3 class="text-xl font-semibold">Mount Manaia Track</h3><p class="mt-2 text-muted">Hike to the summit for breathtaking, panoramic views of the harbour and coastline.</p></div></div>
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/Discover/Adventure/img-1536343093-8889-9752-C7EACADC-9C75-222C-6C0C33C45C4AF553__aWxvdmVrZWxseQo_CropResizeWzE5MDAsMTAwMCw3NSwianBnIl0.jpg" alt="Scuba divers exploring the Poor Knights Islands marine reserve." class="w-full h-56 object-cover"><div class="p-6"><h3 class="text-xl font-semibold">Poor Knights Islands</h3><p class="mt-2 text-muted">Experience a world-class diving and snorkelling destination, teeming with marine life.</p></div></div>
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/Discover/Adventure/20201004_122437.jpg" alt="A person exploring the Abbey Caves with a headlamp." class="w-full h-56 object-cover"><div class="p-6"><h3 class="text-xl font-semibold">Abbey Caves</h3><p class="mt-2 text-muted">See constellations of glowworms in a natural wonderland of limestone caves.</p></div></div>
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/Discover/Adventure/Ocean-Beach-Whangarei.jpg" alt="A surfer riding a wave at Ocean Beach in Whangarei." class="w-full h-56 object-cover"><div class="p-6"><h3 class="text-xl font-semibold">Surfing at Ocean Beach</h3><p class="mt-2 text-muted">Catch some of the best waves in Northland at this stunningly beautiful surf beach.</p></div></div>
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/Discover/Adventure/tour-classic-coffee-cruise.jpg" alt="People kayaking on the calm waters of the Whangarei Harbour." class="w-full h-56 object-cover"><div class="p-6"><h3 class="text-xl font-semibold">Kayaking the Estuary</h3><p class="mt-2 text-muted">Gently paddle the calm waters of the Whangārei Harbour and discover hidden coves.</p></div></div>
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/Discover/Adventure/img-1550055744-1509-21741-p-F3454BCF-E3E9-0912-BB4E5E8DFD2BABDB-2544003__aWxvdmVrZWxseQo_CropResizeWzk0MCw1MzAsOTAsImpwZyJd.jpg" alt="Mountain bikers on a trail in the forests near Whangarei." class="w-full h-56 object-cover"><div class="p-6"><h3 class="text-xl font-semibold">Mountain Biking</h3><p class="mt-2 text-muted">Explore the world-class trails and bike parks nestled in the surrounding forests.</p></div></div>
+                        </div>
+                    </div>
+                    <div id="tab-culture" class="tab-content">
+                        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/Discover/Culture/img-1713977412-4050-2799306-tbd-asset__aWxvdmVrZWxseQo_CropResizeWzE5MDAsMTAwMCw3NSwianBnIl0.jpg" alt="The unique architecture of the Hundertwasser Art Centre." class="w-full h-56 object-cover"><div class="p-6"><h3 class="text-xl font-semibold">Hundertwasser Art Centre</h3><p class="mt-2 text-muted">Explore an iconic architectural masterpiece celebrating art, ecology, and Māori culture.</p></div></div>
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/Discover/Culture/Town%20Basin.jpeg" alt="The vibrant Town Basin marina with boats and cafes." class="w-full h-56 object-cover"><div class="p-6"><h3 class="text-xl font-semibold">Town Basin</h3><p class="mt-2 text-muted">Stroll the marina, browse artisan galleries, and enjoy world-class cafes and restaurants.</p></div></div>
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/Discover/Culture/Otuihau%20Whang%C4%81rei%20Falls.jpg" alt="The beautiful Otuihau Whangārei Falls." class="w-full h-56 object-cover"><div class="p-6"><h3 class="text-xl font-semibold">Otuihau Whangārei Falls</h3><p class="mt-2 text-muted">Visit this stunning 26-metre waterfall and connect with nature on the scenic loop walk.</p></div></div>
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/Discover/Culture/Kiwi%20North.png" alt="A kiwi bird at the Kiwi North nature park." class="w-full h-56 object-cover"><div class="p-6"><h3 class="text-xl font-semibold">Kiwi North</h3><p class="mt-2 text-muted">See a real kiwi and explore the region's heritage at the museum and heritage park.</p></div></div>
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/Discover/Culture/Claphams%20Clock%20Museum.jpg" alt="A collection of unique clocks at Claphams Clock Museum." class="w-full h-56 object-cover"><div class="p-6"><h3 class="text-xl font-semibold">Claphams Clock Museum</h3><p class="mt-2 text-muted">Discover a quirky and fascinating collection of over 1,500 timepieces from around the world.</p></div></div>
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/Discover/Culture/Artisans%20%26%20Farmers%20Markets.jpeg" alt="Fresh produce at a local farmers market." class="w-full h-56 object-cover"><div class="p-6"><h3 class="text-xl font-semibold">Artisans & Farmers Markets</h3><p class="mt-2 text-muted">Experience the local creative spirit and taste fresh regional produce at the weekend markets.</p></div></div>
+                        </div>
+                    </div>
+                    <div id="tab-eat-drink" class="tab-content">
+                         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/Discover/Eat%20%26%20Drink/Artisanal%20Coffee%20Shops.jpg" alt="A cup of artisanal coffee." class="w-full h-56 object-cover"><div class="p-6"><h3 class="text-xl font-semibold">Artisanal Coffee Shops</h3><p class="mt-2 text-muted">Start your day with a perfectly crafted flat white from one of the city's beloved local cafes.</p></div></div>
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/Discover/Eat%20%26%20Drink/Waterfront%20Dining.jpg" alt="A waterfront restaurant with a view of the marina." class="w-full h-56 object-cover"><div class="p-6"><h3 class="text-xl font-semibold">Waterfront Dining</h3><p class="mt-2 text-muted">Enjoy fresh, locally sourced cuisine with stunning views of the marina at the Town Basin.</p></div></div>
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/Discover/Eat%20%26%20Drink/Craft%20Breweries.jpg" alt="A selection of craft beers at a local brewery." class="w-full h-56 object-cover"><div class="p-6"><h3 class="text-xl font-semibold">Craft Breweries</h3><p class="mt-2 text-muted">Sample unique local brews and enjoy a relaxed atmosphere at a nearby craft brewery.</p></div></div>
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/Discover/Eat%20%26%20Drink/Farmers%20Markets.jpeg" alt="A stall at a local farmers market with fresh produce." class="w-full h-56 object-cover"><div class="p-6"><h3 class="text-xl font-semibold">Farmers Markets</h3><p class="mt-2 text-muted">Taste the best of Northland's fresh produce, cheeses, and artisanal goods.</p></div></div>
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/Discover/Eat%20%26%20Drink/Fresh%20Seafood.jpg" alt="A platter of fresh seafood." class="w-full h-56 object-cover"><div class="p-6"><h3 class="text-xl font-semibold">Fresh Seafood</h3><p class="mt-2 text-muted">Indulge in the catch of the day, from classic fish and chips to gourmet seafood platters.</p></div></div>
+                            <div class="bg-white rounded-lg shadow-lg overflow-hidden interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/Discover/Eat%20%26%20Drink/Local%20Vineyards.jpg" alt="A view of a local vineyard in Northland." class="w-full h-56 object-cover"><div class="p-6"><h3 class="text-xl font-semibold">Local Vineyards</h3><p class="mt-2 text-muted">Discover the boutique wineries of the Northland region with a cellar door tasting.</p></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-20 border-t pt-12">
+                    <div class="text-center max-w-3xl mx-auto">
+                         <h2 class="text-3xl font-bold text-brand-dark">Your Local Adventure Awaits</h2>
+                         <p class="mt-4 text-lg text-muted">This is just the start. When you arrive, our team is happy to share their personal favourites and help you plan the perfect Northland itinerary.</p>
+                        <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+                            <a href="/book-a-room" class="bg-brand-primary text-white font-semibold px-8 py-3 rounded-lg hover:opacity-90 transition duration-300 shadow-lg cta-button">Book a Room</a>
+                            <a href="/groups" class="bg-white text-brand-primary font-semibold px-8 py-3 rounded-lg hover:bg-gray-100 transition duration-300 border border-gray-200 shadow-lg cta-button">Enquire for Groups</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-brand-dark text-gray-400">
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <a href="/" class="mb-4 inline-block"><img src="https://wolfecollection.b-cdn.net/WOLFESTREETLOGO%20(2).png" alt="Wolfe Street - Home" class="h-10"></a>
+                    <p class="max-w-md">Upscale co-housing in the heart of Whangārei. Your home for adventure and connection in Northland. <br>Proudly hosted by <a href="/about" class="text-brand-secondary hover:underline">The Stay Collective</a>.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white">Navigate</h4>
+                    <ul class="mt-4 space-y-2">
+                        <li><a href="/book-a-room" class="hover:text-white transition">Book a Room</a></li>
+                        <li><a href="/groups" class="hover:text-white transition">Group Bookings</a></li>
+                        <li><a href="/explore" class="hover:text-white transition">Explore Whangārei</a></li>
+                        <li><a href="/about" class="hover:text-white transition">About</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white">Info</h4>
+                    <ul class="mt-4 space-y-2">
+                        <li><a href="/space-and-experience" class="hover:text-white transition">The Space & Experience</a></li>
+                        <li><a href="/faq" class="hover:text-white transition">FAQ</a></li>
+                        <li><a href="/contact" class="hover:text-white transition">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8 border-t border-gray-700 pt-8 text-center"><p>&copy; 2024 Wolfe Street. All Rights Reserved. Designed by <a href="https://fullyo.io/" target="_blank" rel="noopener noreferrer" class="hover:underline text-brand-secondary">Fullyo</a></p></div>
+        </div>
+    </footer>
+    <button id="back-to-top" class="bg-brand-primary text-white rounded-full p-3 shadow-lg hover:bg-opacity-90 transition duration-300" aria-label="Back to top"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path></svg></button>
+    <script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group Bookings & Corporate Retreats | Wolfe Street, Whangārei</title>
+    <meta name="description" content="Host your corporate retreat, wellness event, or team gathering at Wolfe Street. Discover versatile spaces and modern amenities perfect for connection and collaboration.">
+    <meta property="og:image" content="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-39.jpg">
+    <link rel="icon" type="image/png" href="https://wolfecollection.b-cdn.net/Screenshot%202025-08-24%208.13.16%20PM.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-primary': '#0D505E',
+                        'brand-secondary': '#E4B363',
+                        'brand-light': '#F3F4F6',
+                        'brand-dark': '#111827',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="antialiased">
+    <header class="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md z-50 shadow-sm">
+        <nav class="container mx-auto px-6 py-2 flex justify-between items-center">
+            <a href="/" class="-ml-2"><img src="https://wolfecollection.b-cdn.net/WOLFESTREETLOGO%20(1).png" alt="Wolfe Street - Home" class="h-14"></a>
+            <div id="desktop-nav" class="hidden lg:flex items-center space-x-8">
+                <a href="/book-a-room" class="text-[#111828] hover:text-[#0d515e] transition duration-300">Book a Room</a>
+                <a href="/groups" class="text-[#111828] hover:text-[#0d515e] transition duration-300">Group Bookings</a>
+                <a href="/space-and-experience" class="text-[#111828] hover:text-[#0d515e] transition duration-300">The Space & Experience</a>
+                <a href="/explore" class="text-[#111828] hover:text-[#0d515e] transition duration-300">Explore Whangārei</a>
+                <a href="/contact" class="text-[#111828] hover:text-[#0d515e] transition duration-300">Contact</a>
+                <a href="https://wolfestreet.guestybookings.com/en/properties?minOccupancy=1" target="_blank" rel="noopener noreferrer" class="bg-brand-secondary text-white font-semibold px-5 py-2 rounded-lg hover:opacity-90 transition duration-300 shadow cta-button">Book Now</a>
+            </div>
+            <div class="lg:hidden"><button id="mobile-menu-button" class="text-gray-700 focus:outline-none" aria-label="Open navigation menu"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg></button></div>
+        </nav>
+        <div id="mobile-menu" class="hidden lg:hidden px-6 pb-4 bg-white">
+            <a href="/book-a-room" class="block py-2 text-[#111828] hover:text-[#0d515e]">Book a Room</a>
+            <a href="/groups" class="block py-2 text-[#111828] hover:text-[#0d515e]">Group Bookings</a>
+            <a href="/space-and-experience" class="block py-2 text-[#111828] hover:text-[#0d515e]">The Space & Experience</a>
+            <a href="/explore" class="block py-2 text-[#111828] hover:text-[#0d515e]">Explore Whangārei</a>
+            <a href="/contact" class="block py-2 text-[#111828] hover:text-[#0d515e]">Contact</a>
+            <a href="https://wolfestreet.guestybookings.com/en/properties?minOccupancy=1" target="_blank" rel="noopener noreferrer" class="block mt-4 bg-brand-secondary text-white font-semibold text-center px-5 py-2 rounded-lg hover:opacity-90 shadow cta-button">Book Now</a>
+        </div>
+    </header>
+    <main class="bg-white">
+        <div class="pt-24 lg:pt-32 pb-20 bg-brand-light">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row items-center gap-12">
+                    <div class="lg:w-1/2 slider-container" data-slider="groups">
+                        <img src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-39.jpg" alt="A bright and airy conservatory lounge, perfect for group gatherings." class="slider-image active rounded-lg shadow-2xl w-full h-auto object-cover">
+                        <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-36.jpg" alt="The spacious dining area in the conservatory." class="slider-image rounded-lg shadow-2xl w-full h-auto object-cover">
+                        <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-32.jpg" alt="The modern, fully-equipped kitchen available for groups." class="slider-image rounded-lg shadow-2xl w-full h-auto object-cover">
+                        <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-35.jpg" alt="Comfortable lounge seating for relaxation and collaboration." class="slider-image rounded-lg shadow-2xl w-full h-auto object-cover">
+                        <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-28.jpg" alt="A view of the kitchen showing the high-end appliances." class="slider-image rounded-lg shadow-2xl w-full h-auto object-cover">
+                        <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-11.jpg" alt="A clean and modern shared bathroom facility." class="slider-image rounded-lg shadow-2xl w-full h-auto object-cover">
+                        <button class="slider-prev absolute top-1/2 left-4 transform -translate-y-1/2 bg-white/50 rounded-full p-2 hover:bg-white transition" aria-label="Previous image"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg></button>
+                        <button class="slider-next absolute top-1/2 right-4 transform -translate-y-1/2 bg-white/50 rounded-full p-2 hover:bg-white transition" aria-label="Next image"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></button>
+                    </div>
+                    <div class="lg:w-1/2">
+                        <h1 class="text-4xl md:text-5xl font-bold text-brand-dark">A Space for Connection & Collaboration</h1>
+                        <p class="mt-4 text-lg text-muted">Reserve multiple rooms for your next corporate retreat, wellness event, or team gathering. Our versatile spaces and modern amenities provide the ideal backdrop for connection, creativity, and focus.</p>
+                    </div>
+                </div>
+                <div class="mt-16">
+                    <h2 class="text-3xl font-bold text-brand-dark text-center">Perfect for Every Occasion</h2>
+                    <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <svg class="w-12 h-12 mx-auto text-brand-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            <h3 class="text-xl font-semibold mt-4">Corporate Retreats</h3>
+                            <p class="text-muted mt-2">Inspire your team in a fresh environment designed for focus and collaboration.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <svg class="w-12 h-12 mx-auto text-brand-primary" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M11.25 4.5l7.5 7.5-7.5 7.5m-6-15l7.5 7.5-7.5 7.5" /></svg>
+                            <h3 class="text-xl font-semibold mt-4">Wellness</h3>
+                            <p class="text-muted mt-2">Our serene spaces provide the perfect backdrop for mindfulness and rejuvenation.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <svg class="w-12 h-12 mx-auto text-brand-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                            <h3 class="text-xl font-semibold mt-4">Sports Teams</h3>
+                            <p class="text-muted mt-2">A comfortable and convenient base for training camps and local competitions.</p>
+                        </div>
+                    </div>
+                </div>
+                <div id="group-inquiry-form" class="mt-20 border-t pt-12">
+                    <div class="container mx-auto px-6 max-w-4xl">
+                        <div class="text-center">
+                            <h2 class="text-3xl font-bold text-brand-dark">Plan Your Group Stay</h2>
+                            <p class="mt-4 text-lg text-muted">We'd love to host your group. Please fill out the form below to start the conversation.</p>
+                        </div>
+                        <div class="mt-12 bg-white rounded-lg shadow-xl p-8 md:p-12">
+                            <form name="group-inquiry" method="POST" data-netlify="true">
+                                <input type="hidden" name="form-name" value="group-inquiry" />
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                    <div><label for="group-name" class="block text-sm font-medium text-gray-700">Your Name</label><input type="text" name="group-name" id="group-name" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-brand-primary focus:ring-brand-primary"></div>
+                                    <div><label for="group-org" class="block text-sm font-medium text-gray-700">Group / Organization Name</label><input type="text" name="group-org" id="group-org" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-brand-primary focus:ring-brand-primary"></div>
+                                    <div><label for="group-email" class="block text-sm font-medium text-gray-700">Email</label><input type="email" name="group-email" id="group-email" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-brand-primary focus:ring-brand-primary"></div>
+                                    <div><label for="group-phone" class="block text-sm font-medium text-gray-700">Phone</label><input type="tel" name="group-phone" id="group-phone" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-brand-primary focus:ring-brand-primary"></div>
+                                    <div><label for="group-type" class="block text-sm font-medium text-gray-700">Type of Group</label><select id="group-type" name="group-type" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-brand-primary focus:ring-brand-primary"><option>Corporate</option><option>Wellness</option><option>Sports Team</option><option>Other</option></select></div>
+                                    <div><label for="group-guests" class="block text-sm font-medium text-gray-700">Number of Guests</label><input type="number" name="group-guests" id="group-guests" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-brand-primary focus:ring-brand-primary"></div>
+                                    <div class="sm:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                        <div><label for="group-start-date" class="block text-sm font-medium text-gray-700">Preferred Start Date</label><input type="date" name="group-start-date" id="group-start-date" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-brand-primary focus:ring-brand-primary"></div>
+                                        <div><label for="group-end-date" class="block text-sm font-medium text-gray-700">Preferred End Date</label><input type="date" name="group-end-date" id="group-end-date" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-brand-primary focus:ring-brand-primary"></div>
+                                    </div>
+                                    <div class="sm:col-span-2"><label for="group-message" class="block text-sm font-medium text-gray-700">Additional Details or Questions</label><textarea name="group-message" id="group-message" rows="4" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-brand-primary focus:ring-brand-primary"></textarea></div>
+                                </div>
+                                <div class="mt-8 text-right"><button type="submit" class="w-full sm:w-auto bg-brand-primary text-white font-semibold px-8 py-3 rounded-lg hover:opacity-90 transition duration-300 shadow-lg cta-button">Send Enquiry</button></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-brand-dark text-gray-400">
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <a href="/" class="mb-4 inline-block"><img src="https://wolfecollection.b-cdn.net/WOLFESTREETLOGO%20(2).png" alt="Wolfe Street - Home" class="h-10"></a>
+                    <p class="max-w-md">Upscale co-housing in the heart of Whangārei. Your home for adventure and connection in Northland. <br>Proudly hosted by <a href="/about" class="text-brand-secondary hover:underline">The Stay Collective</a>.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white">Navigate</h4>
+                    <ul class="mt-4 space-y-2">
+                        <li><a href="/book-a-room" class="hover:text-white transition">Book a Room</a></li>
+                        <li><a href="/groups" class="hover:text-white transition">Group Bookings</a></li>
+                        <li><a href="/explore" class="hover:text-white transition">Explore Whangārei</a></li>
+                        <li><a href="/about" class="hover:text-white transition">About</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white">Info</h4>
+                    <ul class="mt-4 space-y-2">
+                        <li><a href="/space-and-experience" class="hover:text-white transition">The Space & Experience</a></li>
+                        <li><a href="/faq" class="hover:text-white transition">FAQ</a></li>
+                        <li><a href="/contact" class="hover:text-white transition">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8 border-t border-gray-700 pt-8 text-center"><p>&copy; 2024 Wolfe Street. All Rights Reserved. Designed by <a href="https://fullyo.io/" target="_blank" rel="noopener noreferrer" class="hover:underline text-brand-secondary">Fullyo</a></p></div>
+        </div>
+    </footer>
+    <button id="back-to-top" class="bg-brand-primary text-white rounded-full p-3 shadow-lg hover:bg-opacity-90 transition duration-300" aria-label="Back to top"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path></svg></button>
+    <script src="script.js" defer></script>
+</body>
+</html>

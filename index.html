@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Wolfe Street | Upscale Co-housing, Whangārei</title>
+    <meta name="description" content="Experience a new way to stay in Whangārei. Wolfe Street offers newly renovated, upscale co-housing with a blend of architectural charm and contemporary design.">
+    <meta property="og:image" content="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-1.jpg">
+    
+    <link rel="icon" type="image/png" href="https://wolfecollection.b-cdn.net/Screenshot%202025-08-24%208.13.16%20PM.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-primary': '#0D505E',
+                        'brand-secondary': '#E4B363',
+                        'brand-light': '#F3F4F6',
+                        'brand-dark': '#111827',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="antialiased">
+    <header class="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md z-50 shadow-sm">
+        <nav class="container mx-auto px-6 py-2 flex justify-between items-center">
+            <a href="/" class="-ml-2">
+                <img src="https://wolfecollection.b-cdn.net/WOLFESTREETLOGO%20(1).png" alt="Wolfe Street - Home" class="h-14">
+            </a>
+            <div id="desktop-nav" class="hidden lg:flex items-center space-x-8">
+                <a href="/book-a-room" class="text-[#111828] hover:text-[#0d515e] transition duration-300">Book a Room</a>
+                <a href="/groups" class="text-[#111828] hover:text-[#0d515e] transition duration-300">Group Bookings</a>
+                <a href="/space-and-experience" class="text-[#111828] hover:text-[#0d515e] transition duration-300">The Space & Experience</a>
+                <a href="/explore" class="text-[#111828] hover:text-[#0d515e] transition duration-300">Explore Whangārei</a>
+                <a href="/contact" class="text-[#111828] hover:text-[#0d515e] transition duration-300">Contact</a>
+                <a href="https://wolfestreet.guestybookings.com/en/properties?minOccupancy=1" target="_blank" rel="noopener noreferrer" class="bg-brand-secondary text-white font-semibold px-5 py-2 rounded-lg hover:opacity-90 transition duration-300 shadow cta-button">Book Now</a>
+            </div>
+            <div class="lg:hidden">
+                <button id="mobile-menu-button" class="text-gray-700 focus:outline-none" aria-label="Open navigation menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+        <div id="mobile-menu" class="hidden lg:hidden px-6 pb-4 bg-white">
+            <a href="/book-a-room" class="block py-2 text-[#111828] hover:text-[#0d515e]">Book a Room</a>
+            <a href="/groups" class="block py-2 text-[#111828] hover:text-[#0d515e]">Group Bookings</a>
+            <a href="/space-and-experience" class="block py-2 text-[#111828] hover:text-[#0d515e]">The Space & Experience</a>
+            <a href="/explore" class="block py-2 text-[#111828] hover:text-[#0d515e]">Explore Whangārei</a>
+            <a href="/contact" class="block py-2 text-[#111828] hover:text-[#0d515e]">Contact</a>
+            <a href="https://wolfestreet.guestybookings.com/en/properties?minOccupancy=1" target="_blank" rel="noopener noreferrer" class="block mt-4 bg-brand-secondary text-white font-semibold text-center px-5 py-2 rounded-lg hover:opacity-90 shadow cta-button">Book Now</a>
+        </div>
+    </header>
+    <main class="bg-white">
+        <section id="hero-video-container" class="flex items-center justify-center text-center">
+            <video id="hero-video" poster="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-1.jpg" autoplay loop muted playsinline>
+                <source src="https://wolfecollection.b-cdn.net/General/22A%20Wolfe%20Street%20V2.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="absolute top-0 left-0 w-full h-full bg-black opacity-50 z-20"></div>
+            <div class="relative z-30 px-6 text-white">
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight">
+                    A New Way to Stay in <span class="text-brand-secondary">Whangārei</span>.
+                </h1>
+                <p class="mt-6 text-lg text-gray-200 max-w-2xl mx-auto">
+                    Welcome to Wolfe Street, a newly renovated boutique accommodation in Whangarei’s very central Regent area. Offering a blend of architectural charm and contemporary design, the property provides premium comfort for business travellers, couples, and groups.
+                </p>
+                <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="/book-a-room" class="bg-brand-primary text-white font-semibold px-8 py-3 rounded-lg hover:opacity-90 transition duration-300 shadow-lg text-center cta-button">Book a Room</a>
+                    <a href="/groups#group-inquiry-form" class="bg-white text-brand-primary font-semibold px-8 py-3 rounded-lg hover:bg-gray-100 transition duration-300 shadow-lg text-center cta-button">Enquire for Groups</a>
+                </div>
+            </div>
+        </section>
+        <section class="py-20 bg-white fade-in-section">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-3xl mx-auto">
+                    <h2 class="text-3xl md:text-4xl font-bold text-brand-dark">An Entire Experience Awaits</h2>
+                    <p class="mt-4 text-lg text-muted">
+                       Nestled against the backdrop of the Hātea River and Parihaka mountain, Wolfe Street features bright communal areas, a stunning conservatory lounge/dining space, and landscaped outdoor seating.
+                    </p>
+                </div>
+                <div class="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-8">
+                    <div class="text-center interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-39.jpg" alt="A bright, modern conservatory lounge with comfortable seating." class="rounded-lg shadow-md w-full h-auto object-cover"><h3 class="mt-4 text-lg font-semibold">Conservatory Lounge</h3></div>
+                    <div class="text-center interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-28.jpg" alt="A fully equipped modern kitchen with high-end appliances." class="rounded-lg shadow-md w-full h-auto object-cover"><h3 class="mt-4 text-lg font-semibold">Modern Kitchen</h3></div>
+                    <div class="text-center interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-23.jpg" alt="A landscaped outdoor seating area with picnic tables." class="rounded-lg shadow-md w-full h-auto object-cover"><h3 class="mt-4 text-lg font-semibold">Outdoor Seating</h3></div>
+                    <div class="text-center interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-11.jpg" alt="A spacious and accessible shared bathroom." class="rounded-lg shadow-md w-full h-auto object-cover"><h3 class="mt-4 text-lg font-semibold">Fully Accessible</h3></div>
+                </div>
+                 <div class="text-center mt-12">
+                    <a href="/space-and-experience" class="bg-white text-brand-primary font-semibold px-8 py-3 rounded-lg hover:bg-gray-100 transition duration-300 border border-gray-200 shadow-lg cta-button">Explore The Space & Experience</a>
+                </div>
+            </div>
+        </section>
+        <section class="py-20 bg-brand-light fade-in-section">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row items-center gap-12">
+                    <div class="lg:w-1/2 lg:order-2">
+                        <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-43.jpg" alt="A stylish private room with a king bed configuration at Wolfe Street." class="rounded-lg shadow-2xl w-full h-auto object-cover">
+                    </div>
+                    <div class="lg:w-1/2 lg:order-1">
+                        <h2 class="text-3xl md:text-4xl font-bold text-brand-dark">Book a Private Room</h2>
+                        <p class="mt-4 text-lg text-muted">
+                            Choose from our Deluxe Ensuite rooms or stylish Boutique Rooms with shared bathrooms. Perfect for solo travellers and couples seeking comfort and value.
+                        </p>
+                        <a href="/book-a-room" class="mt-8 inline-block bg-brand-primary text-white font-semibold px-8 py-3 rounded-lg hover:opacity-90 transition duration-300 shadow-lg cta-button">View Room Options & Book</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-20 bg-white fade-in-section">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col lg:flex-row items-center gap-12">
+                    <div class="lg:w-1/2">
+                        <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-65.jpg" alt="A stylish private room with a twin bed configuration, perfect for groups." class="rounded-lg shadow-2xl w-full h-auto object-cover">
+                    </div>
+                    <div class="lg:w-1/2">
+                        <h2 class="text-3xl md:text-4xl font-bold text-brand-dark">Reserve for Your Group</h2>
+                        <p class="mt-4 text-lg text-muted">
+                            Book multiple rooms for your next corporate retreat, team event, or group getaway. Enjoy exclusive access to our versatile spaces and create a memorable experience for your entire group.
+                        </p>
+                        <a href="/groups#group-inquiry-form" class="mt-8 inline-block bg-brand-secondary text-white font-semibold px-8 py-3 rounded-lg hover:opacity-90 transition duration-300 shadow-lg cta-button">Enquire for Groups</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-20 bg-brand-primary text-white fade-in-section">
+             <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold">A Spirit of Community</h2>
+                <p class="mt-4 text-lg text-gray-300 max-w-3xl mx-auto">
+                    Wolfe Street was born from a simple idea: travel is richer when shared. Our community is not a feature; it's the foundation of the experience.
+                </p>
+                <a href="/space-and-experience" class="mt-8 inline-block bg-white text-brand-primary font-semibold px-8 py-3 rounded-lg hover:bg-gray-100 transition duration-300 shadow-lg cta-button">Discover Our Community</a>
+            </div>
+        </section>
+        <section class="py-20 bg-brand-light fade-in-section">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-3xl mx-auto">
+                    <h2 class="text-3xl md:text-4xl font-bold text-brand-dark">Your Base for Northland</h2>
+                    <p class="mt-4 text-lg text-muted">
+                        Located in Whangārei, you're perfectly positioned to explore the vibrant culture and stunning natural beauty of the region.
+                    </p>
+                </div>
+                <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/Discover/northland.jpg" alt="A scenic view of the Northland coastline, representing adventure." class="w-full h-56 object-cover"><div class="p-6 text-center"><h3 class="text-xl font-semibold text-brand-dark">Adventure</h3></div></div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/Discover/img-1713977412-4050-2799306-tbd-asset__aWxvdmVrZWxseQo_CropResizeWzE5MDAsMTAwMCw3NSwianBnIl0.jpg" alt="The Hundertwasser Art Centre in Whangarei, representing culture." class="w-full h-56 object-cover"><div class="p-6 text-center"><h3 class="text-xl font-semibold text-brand-dark">Culture</h3></div></div>
+                    <div class="bg-white rounded-lg shadow-lg overflow-hidden interactive-card"><img loading="lazy" src="https://wolfecollection.b-cdn.net/Discover/parua-bay-tavern-on-the.jpg" alt="The Parua Bay Tavern, representing local food and drink." class="w-full h-56 object-cover"><div class="p-6 text-center"><h3 class="text-xl font-semibold text-brand-dark">Eat & Drink</h3></div></div>
+                </div>
+                <div class="text-center mt-12">
+                    <a href="/explore" class="bg-brand-primary text-white font-semibold px-8 py-3 rounded-lg hover:opacity-90 transition duration-300 shadow-lg cta-button">Discover Local Attractions</a>
+                </div>
+            </div>
+        </section>
+        <section class="py-20 bg-white fade-in-section">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-3xl mx-auto">
+                    <h2 class="text-3xl md:text-4xl font-bold text-brand-dark">What Our Guests Say</h2>
+                </div>
+                <div class="mt-12 relative">
+                    <button id="prev-testimonial" aria-label="Previous testimonial" class="absolute top-1/2 -left-4 md:-left-12 transform -translate-y-1/2 bg-white rounded-full p-2 shadow-md hover:bg-gray-100 transition z-10">
+                        <svg class="w-6 h-6 text-brand-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                    </button>
+                    <button id="next-testimonial" aria-label="Next testimonial" class="absolute top-1/2 -right-4 md:-right-12 transform -translate-y-1/2 bg-white rounded-full p-2 shadow-md hover:bg-gray-100 transition z-10">
+                         <svg class="w-6 h-6 text-brand-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </button>
+                    <div id="testimonial-slider" class="testimonial-slider-container flex overflow-x-hidden snap-x snap-mandatory gap-8">
+                        <div class="testimonial-card snap-start flex-shrink-0 w-full lg:w-1/2 bg-white p-8 rounded-lg shadow-lg text-center border">
+                            <p class="text-muted">"An absolutely incredible experience. The perfect blend of private luxury and community. The facilities are stunning and the location is unbeatable for exploring Northland."</p>
+                            <p class="mt-4 font-bold text-brand-dark">- Sarah J.</p>
+                        </div>
+                        <div class="testimonial-card snap-start flex-shrink-0 w-full lg:w-1/2 bg-white p-8 rounded-lg shadow-lg text-center border">
+                            <p class="text-muted">"We hosted our company retreat here and it was flawless. The team was incredibly accommodating and the space was perfect for both work sessions and relaxation."</p>
+                            <p class="mt-4 font-bold text-brand-dark">- Mark C. (CEO, Tech Innovate)</p>
+                        </div>
+                        <div class="testimonial-card snap-start flex-shrink-0 w-full lg:w-1/2 bg-white p-8 rounded-lg shadow-lg text-center border">
+                            <p class="text-muted">"As a solo traveler, I felt so welcome. It was easy to meet people in the kitchen and lounge, but I could always retreat to my beautiful room. Can't wait to come back!"</p>
+                            <p class="mt-4 font-bold text-brand-dark">- Chloe L.</p>
+                        </div>
+                         <div class="testimonial-card snap-start flex-shrink-0 w-full lg:w-1/2 bg-white p-8 rounded-lg shadow-lg text-center border">
+                            <p class="text-muted">"The design and attention to detail are just impeccable. You can tell a lot of thought went into creating a space that is both beautiful and functional. The best stay I've had in NZ."</p>
+                            <p class="mt-4 font-bold text-brand-dark">- Ben R.</p>
+                        </div>
+                         <div class="testimonial-card snap-start flex-shrink-0 w-full lg:w-1/2 bg-white p-8 rounded-lg shadow-lg text-center border">
+                            <p class="text-muted">"Fantastic base for our cycling trip. The secure gear storage and tuning station were a huge plus, and the sauna was a lifesaver after a long day on the trails."</p>
+                            <p class="mt-4 font-bold text-brand-dark">- The Auckland Cycling Club</p>
+                        </div>
+                         <div class="testimonial-card snap-start flex-shrink-0 w-full md:w-1/2 bg-white p-8 rounded-lg shadow-lg text-center border">
+                            <p class="text-muted">"The rooftop terrace is a game-changer. Watching the sunset with a glass of wine and chatting with other guests was a highlight of my trip. Highly recommend!"</p>
+                            <p class="mt-4 font-bold text-brand-dark">- Emily W.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="py-20 bg-brand-primary fade-in-section">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-white">Ready for a New Kind of Stay?</h2>
+                <p class="mt-4 text-lg text-gray-300 max-w-2xl mx-auto">
+                    Whether you're planning a solo trip, a group event, or just have a question, we're here to help.
+                </p>
+                <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="/book-a-room" class="bg-brand-secondary text-white font-semibold px-8 py-3 rounded-lg hover:opacity-90 transition duration-300 shadow-lg cta-button">Book a Room</a>
+                    <a href="/contact" class="bg-white text-brand-primary font-semibold px-8 py-3 rounded-lg hover:bg-gray-100 transition duration-300 shadow-lg cta-button">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="bg-brand-dark text-gray-400">
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <a href="/" class="mb-4 inline-block">
+                        <img src="https://wolfecollection.b-cdn.net/WOLFESTREETLOGO%20(2).png" alt="Wolfe Street - Home" class="h-10">
+                    </a>
+                    <p class="max-w-md">Upscale co-housing in the heart of Whangārei. Your home for adventure and connection in Northland. <br>Proudly hosted by <a href="/about" class="text-brand-secondary hover:underline">The Stay Collective</a>.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white">Navigate</h4>
+                    <ul class="mt-4 space-y-2">
+                        <li><a href="/book-a-room" class="hover:text-white transition">Book a Room</a></li>
+                        <li><a href="/groups" class="hover:text-white transition">Group Bookings</a></li>
+                        <li><a href="/explore" class="hover:text-white transition">Explore Whangārei</a></li>
+                        <li><a href="/about" class="hover:text-white transition">About</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white">Info</h4>
+                    <ul class="mt-4 space-y-2">
+                        <li><a href="/space-and-experience" class="hover:text-white transition">The Space & Experience</a></li>
+                        <li><a href="/faq" class="hover:text-white transition">FAQ</a></li>
+                        <li><a href="/contact" class="hover:text-white transition">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8 border-t border-gray-700 pt-8 text-center">
+                <p>&copy; 2024 Wolfe Street. All Rights Reserved. Designed by <a href="https://fullyo.io/" target="_blank" rel="noopener noreferrer" class="hover:underline text-brand-secondary">Fullyo</a></p>
+            </div>
+        </div>
+    </footer>
+    <button id="back-to-top" class="bg-brand-primary text-white rounded-full p-3 shadow-lg hover:bg-opacity-90 transition duration-300" aria-label="Back to top">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path></svg>
+    </button>
+    <script src="script.js" defer></script>
+</body>
+</html>

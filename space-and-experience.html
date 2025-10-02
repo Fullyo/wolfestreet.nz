@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Space & Experience | Wolfe Street Co-housing, Whangārei</title>
+    <meta name="description" content="Discover our shared spaces, from the gourmet kitchen to the stunning conservatory lounge. Wolfe Street is more than a room; it's an entire experience.">
+    <meta property="og:image" content="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-34.jpg">
+    <link rel="icon" type="image/png" href="https://wolfecollection.b-cdn.net/Screenshot%202025-08-24%208.13.16%20PM.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-primary': '#0D505E',
+                        'brand-secondary': '#E4B363',
+                        'brand-light': '#F3F4F6',
+                        'brand-dark': '#111827',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="antialiased">
+    <header class="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-md z-50 shadow-sm">
+        <nav class="container mx-auto px-6 py-2 flex justify-between items-center">
+            <a href="/" class="-ml-2"><img src="https://wolfecollection.b-cdn.net/WOLFESTREETLOGO%20(1).png" alt="Wolfe Street - Home" class="h-14"></a>
+            <div id="desktop-nav" class="hidden lg:flex items-center space-x-8">
+                <a href="/book-a-room" class="text-[#111828] hover:text-[#0d515e] transition duration-300">Book a Room</a>
+                <a href="/groups" class="text-[#111828] hover:text-[#0d515e] transition duration-300">Group Bookings</a>
+                <a href="/space-and-experience" class="text-[#111828] hover:text-[#0d515e] transition duration-300">The Space & Experience</a>
+                <a href="/explore" class="text-[#111828] hover:text-[#0d515e] transition duration-300">Explore Whangārei</a>
+                <a href="/contact" class="text-[#111828] hover:text-[#0d515e] transition duration-300">Contact</a>
+                <a href="https://wolfestreet.guestybookings.com/en/properties?minOccupancy=1" target="_blank" rel="noopener noreferrer" class="bg-brand-secondary text-white font-semibold px-5 py-2 rounded-lg hover:opacity-90 transition duration-300 shadow cta-button">Book Now</a>
+            </div>
+            <div class="lg:hidden"><button id="mobile-menu-button" class="text-gray-700 focus:outline-none" aria-label="Open navigation menu"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg></button></div>
+        </nav>
+        <div id="mobile-menu" class="hidden lg:hidden px-6 pb-4 bg-white">
+            <a href="/book-a-room" class="block py-2 text-[#111828] hover:text-[#0d515e]">Book a Room</a>
+            <a href="/groups" class="block py-2 text-[#111828] hover:text-[#0d515e]">Group Bookings</a>
+            <a href="/space-and-experience" class="block py-2 text-[#111828] hover:text-[#0d515e]">The Space & Experience</a>
+            <a href="/explore" class="block py-2 text-[#111828] hover:text-[#0d515e]">Explore Whangārei</a>
+            <a href="/contact" class="block py-2 text-[#111828] hover:text-[#0d515e]">Contact</a>
+            <a href="https://wolfestreet.guestybookings.com/en/properties?minOccupancy=1" target="_blank" rel="noopener noreferrer" class="block mt-4 bg-brand-secondary text-white font-semibold text-center px-5 py-2 rounded-lg hover:opacity-90 shadow cta-button">Book Now</a>
+        </div>
+    </header>
+    <main class="bg-white">
+        <div class="pt-24 lg:pt-32 pb-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-3xl mx-auto">
+                    <h1 class="text-4xl md:text-5xl font-bold text-brand-dark">More Than a Room. An Entire Experience.</h1>
+                    <p class="mt-4 text-lg text-muted">Your experience at Wolfe Street begins in the comfort and privacy of your beautifully appointed room. From there, the rest of the house unfolds.</p>
+                </div>
+                <div class="mt-20">
+                    <h2 class="text-3xl font-bold text-brand-dark text-center">The Heart of the Home: Our Shared Spaces</h2>
+                    <p class="mt-4 text-lg text-muted text-center max-w-3xl mx-auto">Your private room is just the beginning. The soul of Wolfe Street is found in our beautifully designed shared spaces, created to enhance your stay.</p>
+                    <div class="mt-12 grid md:grid-cols-2 gap-12 items-center">
+                         <div class="slider-container" data-slider="kitchen">
+                            <img src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-26.jpg" alt="The gourmet kitchen at Wolfe Street, perfect for communal meals." class="slider-image active rounded-lg shadow-lg">
+                            <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-27.jpg" alt="The dining area adjacent to the modern kitchen." class="slider-image rounded-lg shadow-lg">
+                            <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-28.jpg" alt="High-end appliances in the shared kitchen." class="slider-image rounded-lg shadow-lg">
+                            <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-29.jpg" alt="A view of the spacious and modern kitchen." class="slider-image rounded-lg shadow-lg">
+                            <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-30.jpg" alt="The kitchen island, a great place for conversation." class="slider-image rounded-lg shadow-lg">
+                            <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-31.jpg" alt="Another view of the well-equipped kitchen." class="slider-image rounded-lg shadow-lg">
+                            <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-32.jpg" alt="The kitchen and dining area, designed for socializing." class="slider-image rounded-lg shadow-lg">
+                            <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-33.jpg" alt="A close-up of the modern kitchen amenities." class="slider-image rounded-lg shadow-lg">
+                            <button class="slider-prev absolute top-1/2 left-4 transform -translate-y-1/2 bg-white/50 rounded-full p-2 hover:bg-white transition" aria-label="Previous image"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg></button>
+                            <button class="slider-next absolute top-1/2 right-4 transform -translate-y-1/2 bg-white/50 rounded-full p-2 hover:bg-white transition" aria-label="Next image"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></button>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-semibold">Gourmet Kitchen & Dining</h3>
+                            <p class="mt-2 text-muted">Our state-of-the-art chef's kitchen is the heart of our home. Featuring high-end appliances, dual sinks, ample counter space, and a large communal dining table, it's the perfect place to cook a meal, share a story, and connect with fellow guests.</p>
+                        </div>
+                    </div>
+                    <div class="mt-12 grid md:grid-cols-2 gap-12 items-center">
+                         <div class="md:order-2 slider-container" data-slider="conservatory">
+                            <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-34.jpg" alt="The bright and airy conservatory lounge." class="slider-image active rounded-lg shadow-lg">
+                            <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-35.jpg" alt="Comfortable seating in the conservatory." class="slider-image rounded-lg shadow-lg">
+                            <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-36.jpg" alt="The dining area within the conservatory." class="slider-image rounded-lg shadow-lg">
+                            <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-37.jpg" alt="A relaxing corner of the conservatory lounge." class="slider-image rounded-lg shadow-lg">
+                            <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-38.jpg" alt="A view from the conservatory to the garden." class="slider-image rounded-lg shadow-lg">
+                            <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-39.jpg" alt="The conservatory lounge, a perfect place to relax." class="slider-image rounded-lg shadow-lg">
+                            <button class="slider-prev absolute top-1/2 left-4 transform -translate-y-1/2 bg-white/50 rounded-full p-2 hover:bg-white transition" aria-label="Previous image"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg></button>
+                            <button class="slider-next absolute top-1/2 right-4 transform -translate-y-1/2 bg-white/50 rounded-full p-2 hover:bg-white transition" aria-label="Next image"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></button>
+                        </div>
+                        <div class="md:order-1">
+                            <h3 class="text-2xl font-semibold">Conservatory Lounge</h3>
+                            <p class="mt-2 text-muted">Relax and unwind in our stunning conservatory-style lounge and dining area. With expansive windows and an abundance of natural light, it's the perfect spot to read a book, enjoy a coffee, or simply take in the hillside and garden outlook.</p>
+                        </div>
+                    </div>
+                    <div class="mt-12 grid md:grid-cols-2 gap-12 items-center">
+                        <div class="slider-container" data-slider="amenities">
+                            <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-1.jpg" alt="The exterior of Wolfe Street, showing the accessible ramp." class="slider-image active rounded-lg shadow-lg">
+                            <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-10.jpg" alt="A view of the modern, accessible shared bathroom." class="slider-image rounded-lg shadow-lg">
+                            <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-11.jpg" alt="The spacious shower in the accessible bathroom." class="slider-image rounded-lg shadow-lg">
+                            <img loading="lazy" src="https://wolfecollection.b-cdn.net/General/22a%20Wolfe%20Street%20updated-19.jpg" alt="The laundry facilities available to all guests." class="slider-image rounded-lg shadow-lg">
+                            <button class="slider-prev absolute top-1/2 left-4 transform -translate-y-1/2 bg-white/50 rounded-full p-2 hover:bg-white transition" aria-label="Previous image"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg></button>
+                            <button class="slider-next absolute top-1/2 right-4 transform -translate-y-1/2 bg-white/50 rounded-full p-2 hover:bg-white transition" aria-label="Next image"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg></button>
+                        </div>
+                        <div>
+                            <h3 class="text-2xl font-semibold">Designed for a Seamless Stay</h3>
+                            <ul class="mt-4 space-y-3 text-muted list-disc list-inside">
+                                <li>High-speed secure Wi-Fi throughout</li>
+                                <li>Full laundry facilities</li>
+                                <li>Onsite parking plus additional free street parking</li>
+                                <li>Full accessibility (ramps, accessible bathroom, etc.)</li>
+                                <li>Sensor foot lights in hallways for safety</li>
+                                <li>Digital lock system for the entire house</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-20 border-t pt-12">
+                    <div class="text-center max-w-3xl mx-auto">
+                         <h2 class="text-3xl font-bold text-brand-dark">The Spirit of Connection</h2>
+                         <p class="mt-4 text-lg text-muted">Our beautiful shared spaces are the soul of Wolfe Street. They are designed to be an extension of your private room—a place to unwind, work, or connect with fellow travelers if you choose. It's here that the spirit of co-housing comes to life, not through rules, but through spontaneous conversations over coffee and shared stories in the lounge.</p>
+                        <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+                            <a href="/book-a-room" class="bg-brand-primary text-white font-semibold px-8 py-3 rounded-lg hover:opacity-90 transition duration-300 shadow-lg cta-button">Book a Room</a>
+                            <a href="/groups" class="bg-white text-brand-primary font-semibold px-8 py-3 rounded-lg hover:bg-gray-100 transition duration-300 border border-gray-200 shadow-lg cta-button">Enquire for Groups</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-brand-dark text-gray-400">
+        <div class="container mx-auto px-6 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="md:col-span-2">
+                    <a href="/" class="mb-4 inline-block"><img src="https://wolfecollection.b-cdn.net/WOLFESTREETLOGO%20(2).png" alt="Wolfe Street - Home" class="h-10"></a>
+                    <p class="max-w-md">Upscale co-housing in the heart of Whangārei. Your home for adventure and connection in Northland. <br>Proudly hosted by <a href="/about" class="text-brand-secondary hover:underline">The Stay Collective</a>.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white">Navigate</h4>
+                    <ul class="mt-4 space-y-2">
+                        <li><a href="/book-a-room" class="hover:text-white transition">Book a Room</a></li>
+                        <li><a href="/groups" class="hover:text-white transition">Group Bookings</a></li>
+                        <li><a href="/explore" class="hover:text-white transition">Explore Whangārei</a></li>
+                        <li><a href="/about" class="hover:text-white transition">About</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold text-white">Info</h4>
+                    <ul class="mt-4 space-y-2">
+                        <li><a href="/space-and-experience" class="hover:text-white transition">The Space & Experience</a></li>
+                        <li><a href="/faq" class="hover:text-white transition">FAQ</a></li>
+                        <li><a href="/contact" class="hover:text-white transition">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8 border-t border-gray-700 pt-8 text-center"><p>&copy; 2024 Wolfe Street. All Rights Reserved. Designed by <a href="https://fullyo.io/" target="_blank" rel="noopener noreferrer" class="hover:underline text-brand-secondary">Fullyo</a></p></div>
+        </div>
+    </footer>
+    <button id="back-to-top" class="bg-brand-primary text-white rounded-full p-3 shadow-lg hover:bg-opacity-90 transition duration-300" aria-label="Back to top"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path></svg></button>
+    <script src="script.js" defer></script>
+</body>
+</html>
